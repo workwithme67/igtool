@@ -1,0 +1,1 @@
+"""IGTool authentication package."""

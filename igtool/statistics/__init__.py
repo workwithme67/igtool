@@ -1,0 +1,1 @@
+"""IGTool statistics package."""
